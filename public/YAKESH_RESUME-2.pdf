@@ -1,0 +1,188 @@
+%PDF-1.4
+1 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+
+2 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R]
+/Count 1
+>>
+endobj
+
+3 0 obj
+<<
+/Type /Page
+/Parent 2 0 R
+/MediaBox [0 0 612 792]
+/Contents 4 0 R
+/Resources <<
+/Font <<
+/F1 5 0 R
+/F2 6 0 R
+>>
+>>
+>>
+endobj
+
+4 0 obj
+<<
+/Length 2800
+>>
+stream
+BT
+/F1 18 Tf
+50 750 Td
+(YAKESH SELVAKUMAR) Tj
+0 -25 Td
+/F2 12 Tf
+(Full Stack Developer | AI/ML Engineer | System Architect) Tj
+0 -20 Td
+(Chennai, India | syakesh82@gmail.com | +91 7397730350) Tj
+0 -20 Td
+(LinkedIn: linkedin.com/in/yakeshs | GitHub: github.com/yakeshs) Tj
+
+0 -40 Td
+/F1 14 Tf
+(PROFESSIONAL SUMMARY) Tj
+0 -20 Td
+/F2 11 Tf
+(Passionate Full Stack Developer and AI enthusiast specializing in building scalable) Tj
+0 -15 Td
+(web applications, intelligent systems, and real-time backend infrastructure.) Tj
+0 -15 Td
+(Currently contributing to cutting-edge projects at ADRIG AI Technologies.) Tj
+
+0 -30 Td
+/F1 14 Tf
+(EDUCATION) Tj
+0 -20 Td
+/F2 11 Tf
+(B.Tech CSE \(AI & ML\) | VIT Chennai | 2021-2025 | CGPA: 7.21) Tj
+0 -15 Td
+(10th & 12th \(CBSE\) | Aditya Vidyashram Residential School | 2019-2021) Tj
+
+0 -30 Td
+/F1 14 Tf
+(EXPERIENCE) Tj
+0 -20 Td
+/F2 12 Tf
+(Full Stack Developer | ADRIG AI Technologies | 2025 - Present) Tj
+0 -15 Td
+/F2 11 Tf
+(• Built scalable applications using React, Node.js, Express, MongoDB) Tj
+0 -12 Td
+(• Created secure REST APIs and real-time WebSocket integrations) Tj
+0 -12 Td
+(• Worked on RAG chatbots, production deployments, and AI features) Tj
+
+0 -25 Td
+/F2 12 Tf
+(Software Development Intern | Mechonyx Automation Pvt Ltd | Sep 2023) Tj
+0 -15 Td
+/F2 11 Tf
+(• Contributed to robotics projects and cross-team collaboration) Tj
+0 -12 Td
+(• Gained experience with embedded systems and IoT integration) Tj
+
+0 -30 Td
+/F1 14 Tf
+(KEY PROJECTS) Tj
+0 -20 Td
+/F2 12 Tf
+(F1 GPT - Formula 1 AI Chatbot) Tj
+0 -15 Td
+/F2 11 Tf
+(Advanced AI chatbot with comprehensive F1 data across all seasons) Tj
+0 -12 Td
+(Technologies: Python, LangChain, OpenAI, Vector DB, RAG, Next.js) Tj
+
+0 -20 Td
+/F2 12 Tf
+(QuickShow - Movie Ticket Booking System) Tj
+0 -15 Td
+/F2 11 Tf
+(Full-stack platform with authentication, payments, real-time features) Tj
+0 -12 Td
+(Technologies: React, Node.js, MongoDB, Stripe, Socket.io) Tj
+
+0 -20 Td
+/F2 12 Tf
+(Aladdyn Mail Server - Complete Email Infrastructure) Tj
+0 -15 Td
+/F2 11 Tf
+(Production-ready mail server with SMTP/IMAP and automation API) Tj
+0 -12 Td
+(Technologies: Linux, Postfix, Dovecot, Node.js, WebSocket) Tj
+
+0 -30 Td
+/F1 14 Tf
+(TECHNICAL SKILLS) Tj
+0 -20 Td
+/F2 11 Tf
+(Languages: JavaScript, Python, TypeScript, SQL, Java, C++, HTML, CSS) Tj
+0 -15 Td
+(Frontend: React, Next.js, Vue.js, Tailwind CSS, Framer Motion) Tj
+0 -15 Td
+(Backend: Node.js, Express, Flask, Django, FastAPI, GraphQL, REST APIs) Tj
+0 -15 Td
+(AI/ML: TensorFlow, PyTorch, OpenCV, LangChain, Vector Database) Tj
+0 -15 Td
+(Databases: MongoDB, PostgreSQL, MySQL, Redis, Firebase) Tj
+0 -15 Td
+(Cloud & DevOps: Vercel, AWS, GCP, Docker, Git, Linux Server, CI/CD) Tj
+
+0 -30 Td
+/F1 14 Tf
+(PUBLICATIONS & CERTIFICATIONS) Tj
+0 -20 Td
+/F2 11 Tf
+(IEEE Access Journal \(2025\): "Multi-Attention based CNN for Tamil) Tj
+0 -12 Td
+(Handwritten Character Recognition" - Co-author) Tj
+0 -15 Td
+(Tableau Course \(Udemy, Feb 2024\)) Tj
+0 -12 Td
+(AI Governance Professional \(IAPP AIGP, Udemy\)) Tj
+
+ET
+endstream
+endobj
+
+5 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+>>
+endobj
+
+6 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+>>
+endobj
+
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000274 00000 n 
+0000003126 00000 n 
+0000003184 00000 n 
+trailer
+<<
+/Size 7
+/Root 1 0 R
+>>
+startxref
+3239
+%%EOF
