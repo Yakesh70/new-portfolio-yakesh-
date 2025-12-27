@@ -1,8 +1,20 @@
 'use client'
 import { useState, useEffect } from 'react'
 import { Menu, X, Download, Home, User, Briefcase, Code, Award, Mail } from 'lucide-react'
-import { motion, AnimatePresence } from 'framer-motion'
+import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion'
 import ThemeToggle from './ThemeToggle'
+
+function ScrollProgressBar() {
+  const { scrollYProgress } = useScroll()
+  const scaleX = useTransform(scrollYProgress, [0, 1], [0, 1])
+  
+  return (
+    <motion.div
+      className="fixed top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-white via-gray-400 to-white z-50 origin-left shadow-lg shadow-white/20"
+      style={{ scaleX }}
+    />
+  )
+}
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
@@ -42,54 +54,66 @@ export default function Navbar() {
   return (
     <>
       <motion.nav
-        initial={{ y: -100 }}
-        animate={{ y: 0 }}
+        initial={{ y: -100, opacity: 0 }}
+        animate={{ y: 0, opacity: 1 }}
+        transition={{ duration: 0.6, ease: "easeOut" }}
         className={`fixed top-0 w-full z-50 transition-all duration-500 ${
           scrolled 
-            ? 'glass-dark shadow-2xl border-b border-white/10' 
+            ? 'glass-dark shadow-2xl border-b border-white/10 backdrop-blur-xl' 
             : 'bg-transparent'
         }`}
       >
         <div className="max-w-7xl mx-auto px-6">
-          <div className="flex justify-between items-center h-20">
-            {/* Logo */}
-            <motion.div
-              whileHover={{ scale: 1.05 }}
-              className="font-bold text-2xl text-gradient-animated cursor-pointer"
-            >
-              Yakesh
-            </motion.div>
-
-            {/* Desktop Menu */}
+          <div className="flex justify-center items-center h-20">
+            {/* Desktop Menu - Centered */}
             <div className="hidden lg:flex items-center space-x-1">
+              {/* Enhanced Logo */}
+              <motion.a
+                href="#home"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="relative font-bold text-2xl text-gradient-animated cursor-pointer group mr-8"
+              >
+                <span className="relative z-10">Yakesh</span>
+                <motion.span
+                  className="absolute inset-0 bg-white/10 blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+                  animate={{ scale: [1, 1.2, 1] }}
+                  transition={{ duration: 2, repeat: Infinity }}
+                />
+              </motion.a>
               {navItems.map((item) => {
                 const Icon = item.icon
                 return (
                   <motion.a
                     key={item.name}
                     href={item.href}
-                    whileHover={{ scale: 1.05 }}
+                    whileHover={{ scale: 1.05, y: -2 }}
                     whileTap={{ scale: 0.95 }}
-                    className={`relative flex items-center space-x-2 px-4 py-2 rounded-xl transition-all duration-300 ${
+                    className={`relative flex items-center space-x-2 px-4 py-2 rounded-xl transition-all duration-300 group/nav ${
                       activeSection === item.href.slice(1)
-                        ? 'text-primary-400 bg-primary-500/10'
+                        ? 'text-white bg-white/10'
                         : 'text-gray-300 hover:text-white hover:bg-white/5'
                     }`}
                   >
-                    <Icon className="w-4 h-4" />
-                    <span className="text-sm font-medium">{item.name}</span>
                     {activeSection === item.href.slice(1) && (
                       <motion.div
                         layoutId="activeSection"
-                        className="absolute inset-0 bg-primary-500/20 rounded-xl border border-primary-500/30"
+                        className="absolute inset-0 bg-white/10 rounded-xl border border-white/20 shadow-lg shadow-white/10"
                         transition={{ type: "spring", bounce: 0.2, duration: 0.6 }}
+                      />
+                    )}
+                    <Icon className={`w-4 h-4 relative z-10 ${activeSection === item.href.slice(1) ? 'text-white' : 'group-hover/nav:text-white'} transition-colors`} />
+                    <span className="text-sm font-semibold relative z-10">{item.name}</span>
+                    {activeSection === item.href.slice(1) && (
+                      <motion.div
+                        className="absolute -bottom-1 left-1/2 w-1 h-1 bg-white rounded-full -translate-x-1/2"
+                        animate={{ scale: [1, 1.5, 1], opacity: [1, 0.7, 1] }}
+                        transition={{ duration: 2, repeat: Infinity }}
                       />
                     )}
                   </motion.a>
                 )
               })}
-              
-
               
               <div className="ml-4">
                 <ThemeToggle />
@@ -98,6 +122,14 @@ export default function Navbar() {
 
             {/* Mobile Menu Button */}
             <div className="lg:hidden flex items-center space-x-4">
+              <motion.a
+                href="#home"
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                className="relative font-bold text-2xl text-gradient-animated cursor-pointer group mr-4"
+              >
+                <span className="relative z-10">Yakesh</span>
+              </motion.a>
               <ThemeToggle />
               <motion.button
                 whileTap={{ scale: 0.9 }}
@@ -144,16 +176,8 @@ export default function Navbar() {
         </AnimatePresence>
       </motion.nav>
 
-      {/* Scroll Progress Bar */}
-      <motion.div
-        className="fixed top-0 left-0 right-0 h-1 bg-gradient-to-r from-primary-500 to-primary-600 z-50 origin-left"
-        style={{
-          scaleX: scrolled ? 1 : 0,
-        }}
-        initial={{ scaleX: 0 }}
-        animate={{ scaleX: scrolled ? 1 : 0 }}
-        transition={{ duration: 0.3 }}
-      />
+      {/* Enhanced Scroll Progress Bar */}
+      <ScrollProgressBar />
     </>
   )
 }

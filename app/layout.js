@@ -15,12 +15,6 @@ export default function RootLayout({ children }) {
         <ThemeProvider>
           {children}
         </ThemeProvider>
-        {/* Aladdyn AI Chat Widget */}
-        <script 
-          src="https://ai-chat-widget-production.up.railway.app/chatbot.min.js?apiKey=c96442a1-94fd-42f3-a63b-c736014e7a42"
-          async
-          defer
-        ></script>
       </body>
     </html>
   )

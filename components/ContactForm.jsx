@@ -92,7 +92,7 @@ export default function ContactForm() {
           type="submit"
           whileHover={{ scale: 1.02 }}
           whileTap={{ scale: 0.98 }}
-          className="w-full px-8 py-4 bg-gradient-to-r from-primary-500 to-purple-500 text-white font-semibold rounded-xl hover:shadow-lg hover:shadow-primary-500/25 transition-all duration-300"
+          className="w-full px-8 py-4 bg-white text-black font-semibold rounded-xl hover:shadow-lg hover:shadow-white/20 transition-all duration-300"
         >
           Send Message
         </motion.button>

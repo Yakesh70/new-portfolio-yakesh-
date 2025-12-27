@@ -26,28 +26,28 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #1e293b;
+  background: #000000;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  background: linear-gradient(135deg, #ffffff, #a3a3a3);
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  background: linear-gradient(135deg, #ffffff, #a3a3a3);
 }
 
-/* Background Effects */
+/* Background Effects - Black & White */
 .bg-mesh {
   background: 
-    radial-gradient(at 40% 20%, hsla(228,100%,74%,1) 0px, transparent 50%),
-    radial-gradient(at 80% 0%, hsla(189,100%,56%,1) 0px, transparent 50%),
-    radial-gradient(at 0% 50%, hsla(355,100%,93%,1) 0px, transparent 50%),
-    radial-gradient(at 80% 50%, hsla(340,100%,76%,1) 0px, transparent 50%),
-    radial-gradient(at 0% 100%, hsla(22,100%,77%,1) 0px, transparent 50%),
-    radial-gradient(at 80% 100%, hsla(242,100%,70%,1) 0px, transparent 50%),
-    radial-gradient(at 0% 0%, hsla(343,100%,76%,1) 0px, transparent 50%);
+    radial-gradient(at 40% 20%, hsla(0,0%,100%,0.05) 0px, transparent 50%),
+    radial-gradient(at 80% 0%, hsla(0,0%,100%,0.03) 0px, transparent 50%),
+    radial-gradient(at 0% 50%, hsla(0,0%,100%,0.04) 0px, transparent 50%),
+    radial-gradient(at 80% 50%, hsla(0,0%,100%,0.03) 0px, transparent 50%),
+    radial-gradient(at 0% 100%, hsla(0,0%,100%,0.05) 0px, transparent 50%),
+    radial-gradient(at 80% 100%, hsla(0,0%,100%,0.04) 0px, transparent 50%),
+    radial-gradient(at 0% 0%, hsla(0,0%,100%,0.03) 0px, transparent 50%);
 }
 
 .bg-dots {
@@ -60,34 +60,49 @@ body {
   background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(20px);
   border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
 }
 
 .glass-dark {
-  background: rgba(15, 15, 35, 0.8);
+  background: rgba(0, 0, 0, 0.8);
   backdrop-filter: blur(20px);
-  border: 1px solid rgba(217, 70, 239, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-/* Text Effects */
+/* Text Effects - Black & White Theme */
 .text-gradient {
-  background: linear-gradient(135deg, #d946ef 0%, #f43f5e 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #d4d4d4 50%, #a3a3a3 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.2));
 }
 
 .text-gradient-animated {
-  background: linear-gradient(-45deg, #d946ef, #f43f5e, #ec4899, #8b5cf6);
+  display: inline-block;
+  position: relative;
+  color: #ffffff;
+  background: linear-gradient(-45deg, #ffffff, #e5e5e5, #d4d4d4, #a3a3a3, #ffffff);
   background-size: 400% 400%;
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
   background-clip: text;
-  animation: gradient 4s ease infinite;
+  -webkit-background-clip: text;
+  animation: gradient 6s ease infinite;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Fallback for visibility */
+.text-gradient-animated::after {
+  content: attr(data-text);
+  position: absolute;
+  left: 0;
+  top: 0;
+  z-index: -1;
+  color: #ffffff;
+  opacity: 0.3;
 }
 
 .text-glow {
-  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
 }
 
 /* Hover Effects */
@@ -101,7 +116,7 @@ body {
 }
 
 .hover-glow:hover {
-  box-shadow: 0 0 30px rgba(59, 130, 246, 0.4);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.1);
 }
 
 /* Magnetic Effect */
@@ -141,8 +156,8 @@ body {
 .neon-border {
   position: relative;
   border: 2px solid transparent;
-  background: linear-gradient(45deg, #1e293b, #334155) padding-box,
-              linear-gradient(45deg, #3b82f6, #8b5cf6, #ec4899) border-box;
+  background: linear-gradient(45deg, #000000, #1a1a1a) padding-box,
+              linear-gradient(45deg, #ffffff, #d4d4d4, #a3a3a3) border-box;
 }
 
 /* Floating Animation */
@@ -153,7 +168,7 @@ body {
 /* Typewriter Effect */
 .typewriter {
   overflow: hidden;
-  border-right: 2px solid #3b82f6;
+  border-right: 2px solid #ffffff;
   white-space: nowrap;
   animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
 }
@@ -165,7 +180,7 @@ body {
 
 @keyframes blink-caret {
   from, to { border-color: transparent; }
-  50% { border-color: #3b82f6; }
+  50% { border-color: #ffffff; }
 }
 
 /* Smooth Reveal */
@@ -191,9 +206,149 @@ body {
 
 /* Card Styles */
 .card {
-  @apply glass-dark rounded-2xl p-8 hover-lift hover-glow border border-primary-500/20;
+  @apply glass-dark rounded-2xl p-8 hover-lift hover-glow border border-white/10;
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.9) 0%, rgba(10, 10, 10, 0.8) 100%);
+  backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37), 
+              0 0 0 1px rgba(255, 255, 255, 0.05),
+              inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 60px 0 rgba(255, 255, 255, 0.05),
+              0 0 0 1px rgba(255, 255, 255, 0.1),
+              inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transform: translateY(-8px) scale(1.01);
 }
 
 .card-minimal {
   @apply bg-dark-800/50 border border-dark-700 rounded-xl p-6 hover:border-primary-500/50 transition-all duration-300;
+}
+
+/* Enhanced Glass Morphism */
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37),
+              inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.glass-dark {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.95) 0%, rgba(10, 10, 10, 0.9) 100%);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4),
+              0 0 0 1px rgba(255, 255, 255, 0.05),
+              inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+/* Enhanced Text Gradient - Black & White */
+.text-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #d4d4d4 50%, #a3a3a3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.2));
+}
+
+.text-gradient-animated {
+  background: linear-gradient(-45deg, #ffffff, #e5e5e5, #d4d4d4, #a3a3a3, #ffffff);
+  background-size: 400% 400%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradient 6s ease infinite;
+  filter: drop-shadow(0 0 30px rgba(255, 255, 255, 0.2));
+}
+
+/* Professional Glow Effects - Black & White */
+.glow-primary {
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.1),
+              0 0 40px rgba(255, 255, 255, 0.05),
+              0 0 60px rgba(255, 255, 255, 0.03);
+}
+
+.glow-primary-hover:hover {
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.15),
+              0 0 60px rgba(255, 255, 255, 0.1),
+              0 0 90px rgba(255, 255, 255, 0.05);
+}
+
+/* Enhanced Hover Effects */
+.hover-lift {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-lift:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3),
+              0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+/* Professional Button Styles - Black & White */
+.btn-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #e5e5e5 50%, #d4d4d4 100%);
+  background-size: 200% 200%;
+  animation: gradient 3s ease infinite;
+  box-shadow: 0 10px 30px rgba(255, 255, 255, 0.1),
+              0 0 0 0 rgba(255, 255, 255, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  color: #000000;
+}
+
+.btn-gradient:hover {
+  background-position: right center;
+  box-shadow: 0 15px 40px rgba(255, 255, 255, 0.15),
+              0 0 0 4px rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Section Dividers */
+.section-divider {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(255, 255, 255, 0.3) 50%, 
+    transparent 100%);
+  margin: 4rem 0;
+}
+
+.section-divider::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100px;
+  height: 1px;
+  background: linear-gradient(90deg, #ffffff, #a3a3a3);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Background Size Utility */
+.bg-size-200 {
+  background-size: 200% 200%;
+}
+
+/* Enhanced Section Styling */
+section {
+  position: relative;
+}
+
+section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, 
+    transparent 0%, 
+    rgba(255, 255, 255, 0.2) 50%, 
+    transparent 100%);
+  opacity: 0.5;
 }
