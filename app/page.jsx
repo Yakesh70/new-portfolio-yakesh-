@@ -28,6 +28,12 @@ export default function Home() {
       github: "#"
     },
     {
+      title: "Railway Rule Clarifier AI",
+      description: "Southern Railway rule book website with multiple interlinked chapters, OCR processing, and AI-powered knowledge support bot. Features comprehensive rule navigation, document extraction, and interactive Q&A system for railway regulations.",
+      technologies: ["Next.js", "PostgreSQL", "Tesseract OCR"],
+      github: "#"
+    },
+    {
       title: "Barron Tech Serve – Employee Tracking System",
       description: "Mobile application for employee tracking with live GPS tracking dashboard. Managed as Project Manager, Team Lead, and Developer (Admin Panel). Features real-time employee location tracking, trip management, and location-based expense calculation in rupees.",
       technologies: ["Mobile App", "React Native", "Real-time Tracking", "GPS", "Dashboard", "Admin Panel", "Express.js", "MongoDB"],
