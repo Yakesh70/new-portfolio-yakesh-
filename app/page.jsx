@@ -22,6 +22,18 @@ export default function Home() {
 
   const projects = [
     {
+      title: "Aladdyn – AI Agent SaaS Platform",
+      description: "SaaS platform connecting AI agents to business messaging channels (WhatsApp, Email, Instagram). Enables automation and scaling of customer support conversations with advanced AI capabilities.",
+      technologies: ["Vite", "Express.js", "Microservices", "PostgreSQL", "Prisma ORM", "Mail Server", "MCP", "RAG"],
+      github: "#"
+    },
+    {
+      title: "Barron Tech Serve – Employee Tracking System",
+      description: "Mobile application for employee tracking with live GPS tracking dashboard. Managed as Project Manager, Team Lead, and Developer (Admin Panel). Features real-time employee location tracking, trip management, and location-based expense calculation in rupees.",
+      technologies: ["Mobile App", "React Native", "Real-time Tracking", "GPS", "Dashboard", "Admin Panel", "Express.js", "MongoDB"],
+      github: "#"
+    },
+    {
       title: "Aladdyn Mail Server – Complete Email Infrastructure",
       description: "Built a production-ready mail server using Linux, Postfix, Dovecot, Node.js, and Express. Implemented SMTP/IMAP, domain management, and DNS records. Created MCP (Mail Control Protocol) API for email automation and chatbot commands with real-time WebSocket integration.",
       technologies: ["Linux", "Postfix", "Dovecot", "Node.js", "Express", "WebSocket", "DNS", "SMTP"],
@@ -69,7 +81,7 @@ export default function Home() {
   ]
 
   const skills = {
-    "Languages": ["JavaScript", "Python", "TypeScript", "SQL", "R", "HTML", "CSS", "Java", "C++", "Go"],
+    "Languages": ["JavaScript", "Python", "TypeScript", "SQL", "HTML", "CSS", "Java", "C++"],
     "Frontend": ["React", "Next.js", "Vue.js", "Tailwind CSS", "Framer Motion", "Three.js", "GSAP"],
     "Backend": ["Node.js", "Express", "Flask", "Django", "FastAPI", "GraphQL", "REST APIs"],
     "AI/ML": ["TensorFlow", "PyTorch", "OpenCV", "LangChain", "Hugging Face", "Vector Database"],
